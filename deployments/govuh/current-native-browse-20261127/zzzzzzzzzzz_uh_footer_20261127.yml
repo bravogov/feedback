@@ -1,0 +1,47 @@
+en:
+  components:
+    layout_footer:
+      navigation_links:
+      - title: Services and information
+        menu_contents:
+        - text: Arts, culture and activities
+          href: /browse/culture-and-recreation
+        - text: Citizenship and living in Havenstead
+          href: /browse/citizenship-and-living-in-havenstead
+        - text: Crime, justice and the law
+          href: /browse/crime-justice-and-the-law
+        - text: Education and learning
+          href: /browse/education-and-learning
+        - text: Employing people
+          href: /browse/employing-people
+        - text: Local services
+          href: /browse/local-services
+        - text: Other nations and consular help
+          href: /browse/entry-advice-and-consular-help
+        - text: Visas and immigration
+          href: /browse/visas-and-immigration
+        - text: Wellbeing and care
+          href: /browse/wellbeing-and-care
+        - text: Working, jobs and skills
+          href: /browse/working-jobs-and-skills
+      - title: Government activity
+        menu_contents:
+        - text: Departments
+          href: /government/organisations
+        - text: News
+          href: /search/news-and-communications
+        - text: Guidance and regulation
+          href: /search/guidance-and-regulation
+        - text: Research and statistics
+          href: /search/research-and-statistics
+        - text: Policy papers and consultations
+          href: /search/policy-papers-and-consultations
+        - text: Transparency
+          href: /search/transparency-and-freedom-of-information-releases
+        - text: How government works
+          href: /government/how-government-works
+      licence_html: Original UH content is available under the <a class="govuk-footer__link" href="https://nationalarchives.gov.uhrblx.com/doc/open-government-licence/version/3/"
+        rel="license">UH Open Government Licence v3.0</a>, except where otherwise stated. Third-party material retains its
+        own licence.
+      copyright_html: <a class="govuk-footer__link govuk-footer__copyright-logo" href="https://nationalarchives.gov.uhrblx.com/information-management/re-using-public-sector-information/uh-government-licensing-framework/crown-copyright/">©
+        UH Crown copyright</a>

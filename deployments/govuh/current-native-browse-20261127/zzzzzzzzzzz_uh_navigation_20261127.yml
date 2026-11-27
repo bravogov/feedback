@@ -1,0 +1,55 @@
+en:
+  components:
+    layout_super_navigation_header:
+      logo_link_title: Go to the GOV.UH homepage
+      navigation_link:
+        href: /browse
+        label: Menu
+      navigation_links_columns:
+      - label: Services and information
+        size: 2
+        menu_contents:
+        - label: Arts, culture and activities
+          href: /browse/culture-and-recreation
+        - label: Citizenship and living in Havenstead
+          href: /browse/citizenship-and-living-in-havenstead
+        - label: Crime, justice and the law
+          href: /browse/crime-justice-and-the-law
+        - label: Education and learning
+          href: /browse/education-and-learning
+        - label: Employing people
+          href: /browse/employing-people
+        - label: Local services
+          href: /browse/local-services
+        - label: Other nations and consular help
+          href: /browse/entry-advice-and-consular-help
+        - label: Visas and immigration
+          href: /browse/visas-and-immigration
+        - label: Wellbeing and care
+          href: /browse/wellbeing-and-care
+        - label: Working, jobs and skills
+          href: /browse/working-jobs-and-skills
+      - label: Government activity
+        column_size: 1
+        menu_contents:
+        - label: Departments
+          href: /government/organisations
+          description: Departments, agencies and public bodies
+        - label: News
+          href: /search/news-and-communications
+          description: News stories, speeches, letters and notices
+        - label: Guidance and regulation
+          href: /search/guidance-and-regulation
+          description: Detailed guidance, regulations and rules
+        - label: Research and statistics
+          href: /search/research-and-statistics
+          description: Reports, analysis and official statistics
+        - label: Policy papers and consultations
+          href: /search/policy-papers-and-consultations
+          description: Consultations and strategy
+        - label: Transparency
+          href: /search/transparency-and-freedom-of-information-releases
+          description: Data, Freedom of Information releases and corporate reports
+      navigation_menu_heading: Navigation menu
+      navigation_search_subheading: Search
+      search_text: Search GOV.UH
