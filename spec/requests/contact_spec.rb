@@ -35,6 +35,13 @@ RSpec.describe "Contact", type: :request do
     expect(page).to have_title "Find contact details for services - GOV.UK"
   end
 
+  it "keeps private information out of ordinary contact enquiries without inherited UK examples" do
+    visit "/contact/govuk"
+
+    expect(page).to have_content("Do not include personal information, passwords, payment card details")
+    expect(page).not_to have_content("National Insurance number")
+  end
+
   it "should pass index_section_count to the details component on the index page" do
     visit "/contact"
 
