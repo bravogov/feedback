@@ -40,6 +40,8 @@ RSpec.describe "Contact", type: :request do
 
     expect(page).to have_content("Do not include personal information, passwords, payment card details")
     expect(page).not_to have_content("National Insurance number")
+    expect(page).to have_content("United Hampshire Government website")
+    expect(page).not_to have_content("fictional Roblox community")
   end
 
   it "should pass index_section_count to the details component on the index page" do
